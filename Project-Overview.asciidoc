@@ -1,11 +1,11 @@
-# Project Overview — Local Art Archive
+# Project Overview - Local Art Archive
 
 ## The idea
-**Local Art Archive** is a website where people can share and discover **local and traditional art** — for example ebru (paper marbling), İznik tiles, kilims, miniature painting, calligraphy, woodwork, and works by local artists in their own city.
+**Local Art Archive** is a website where people can share and discover **local and traditional art** - for example ebru (paper marbling), İznik tiles, kilims, miniature painting, calligraphy, woodwork, and works by local artists in their own city.
 
 Many of these works only live in small workshops, family homes or a neighbourhood. The goal is to give them a simple online home: a photo, a short story, *where* it comes from, and a place for people to talk about it.
 
-An example of this kind of site (given in class): <https://swe573-2025719006.onrender.com/> — a small gallery of traditional Turkish art forms. My project starts from the same idea and adds **location, tags, search, a map and comments**.
+An example of this kind of site (given in class): <https://swe573-2025719006.onrender.com/> - a small gallery of traditional Turkish art forms. My project starts from the same idea and adds **location, tags, search, a map and comments**.
 
 ## Who will use it?
 
@@ -23,5 +23,5 @@ An example of this kind of site (given in class): <https://swe573-2025719006.onr
 - ❌ Out of scope (maybe later): selling artworks, messaging between users, mobile app, multiple languages.
 
 ## Related pages
-- [[Requirements]] — what the system must do
-- [[Resources and Plan]] — tools, time and milestones
+- [[Requirements]] - what the system must do
+- [[Resources and Plan]] - tools, time and milestones
