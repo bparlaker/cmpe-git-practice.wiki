@@ -54,10 +54,10 @@ Each requirement has an ID (e.g. `FR-2.1`) so issues can refer to it.
 ## 3. Data (first draft)
 
 ```
-User ──< Artwork >── ArtForm
+User --< Artwork >-- ArtForm
             │
-            ├──< Comment >── User
-            └──<>── Tag   (many-to-many)
+            ├--< Comment >-- User
+            └--<>-- Tag   (many-to-many)
 ```
 
 | Entity | Main fields |
@@ -73,4 +73,4 @@ User ──< Artwork >── ArtForm
 - Do we need moderation before an artwork is published? → no for now; admin removes afterwards (FR-5.1).
 - Language of the UI: English for now.
 
-*These requirements will change as the project goes on — changes are tracked in the wiki history.*
+*These requirements will change as the project goes on - changes are tracked in the wiki history.*
