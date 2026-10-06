@@ -5,7 +5,16 @@ This wiki collects my notes on **Git version management** and on how this reposi
 ## About me
 I'm **Berker Parlaker** — see the [README](https://github.com/bparlaker/cmpe-git-practice#readme) for a short introduction. What I like most about Git: every change is recorded, attributed, explained and reversible.
 
-## Pages
+## 🎨 Term project: Local Art Archive
+A website for sharing and discovering **local and traditional art** (ebru, çini, kilim, miniature, local artists…).
+
+| Page | Contents |
+|---|---|
+| [[Project Overview]] | The idea, users, a sample scenario, scope |
+| [[Requirements]] | Functional & non-functional requirements (MoSCoW) and first data model |
+| [[Resources and Plan]] | People, time, tools, milestones, risks |
+
+## Git notes
 
 | Page | What you'll learn |
 |---|---|
