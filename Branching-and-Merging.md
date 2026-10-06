@@ -1,7 +1,7 @@
 # Branching and Merging
 
 ## Why branch?
-A branch lets you work on a feature, fix, or experiment **in isolation** — `main` stays stable while you try things.
+A branch lets you work on a feature, fix, or experiment **in isolation** - `main` stays stable while you try things.
 
 ```bash
 git switch -c feature/issue-labels     # create and switch
@@ -23,7 +23,7 @@ git push -u origin docs/undoing-changes
 
 ## Fast-forward vs. merge commit
 
-**Fast-forward** — `main` has not moved, so Git just slides the pointer:
+**Fast-forward** - `main` has not moved, so Git just slides the pointer:
 
 ```
 before:  A---B (main)            after:  A---B---C---D (main, feature)
@@ -31,7 +31,7 @@ before:  A---B (main)            after:  A---B---C---D (main, feature)
                C---D (feature)
 ```
 
-**Three-way merge** — both branches moved, Git creates a merge commit `M`:
+**Three-way merge** - both branches moved, Git creates a merge commit `M`:
 
 ```
 A---B---E (main)          A---B---E-------M (main)
