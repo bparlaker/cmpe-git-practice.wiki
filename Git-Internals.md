@@ -1,6 +1,6 @@
-# Git Internals — what is a commit, really?
+# Git Internals - what is a commit, really?
 
-Most Git confusion disappears once you see that Git is just a **content-addressed key–value store** plus a few **pointers**.
+Most Git confusion disappears once you see that Git is just a **content-addressed key-value store** plus a few **pointers**.
 
 ## 1. Four object types
 
@@ -59,7 +59,7 @@ A <-- B <-- C <-- D   (main)
               E <-- F (feature)
 ```
 
-Changing anything in an old commit changes its hash — and therefore the hash of every commit after it. That is why history is **tamper-evident**, and why rewriting pushed history is disruptive.
+Changing anything in an old commit changes its hash - and therefore the hash of every commit after it. That is why history is **tamper-evident**, and why rewriting pushed history is disruptive.
 
 ## 4. Branches and HEAD are just tiny files
 
@@ -73,5 +73,5 @@ A branch is a 41-byte file holding a hash. Creating a branch is therefore instan
 ## 5. Cool facts
 
 - `git gc` packs objects and stores **deltas**, so repositories stay small even though Git conceptually stores full snapshots.
-- An **empty folder** cannot be committed — trees only list things that contain blobs. (Convention: add a `.gitkeep` file.)
-- `git fsck` verifies every hash in the repo — corruption can't go unnoticed.
+- An **empty folder** cannot be committed - trees only list things that contain blobs. (Convention: add a `.gitkeep` file.)
+- `git fsck` verifies every hash in the repo - corruption can't go unnoticed.
