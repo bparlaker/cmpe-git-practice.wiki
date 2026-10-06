@@ -70,7 +70,7 @@ GitHub creates `bug`, `documentation`, `duplicate`, `enhancement`, `good first i
 | `Effort: Large` | a day or more – consider splitting |
 
 ### Area — *which part of the project?* (warm browns)
-`Area: README` · `Area: Wiki` · `Area: Repo Setup` · `Area: Accessibility`
+`Area: README` · `Area: Wiki` · `Area: Repo Setup` · `Area: Accessibility` · `Area: Design` · `Area: Backend` · `Area: Frontend` · `Area: Deployment` *(the last four were added for the term project)*
 
 ### Community (GitHub-recognised, unchanged names)
 `good first issue` · `help wanted`
