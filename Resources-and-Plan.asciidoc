@@ -1,0 +1,50 @@
+# Resources and Plan
+
+## People
+| Who | Role |
+|---|---|
+| Berker Parlaker | Developer (everything: requirements, design, coding, testing, deployment) |
+| Course instructor (@uskudarli) | Reviewer / stakeholder — feedback on milestones |
+
+## Time
+- About **8 weeks**: early October → **end of November / early December**.
+- Planned effort: roughly **8–10 hours per week**.
+
+## Tools & technologies
+| Need | Choice | Why |
+|---|---|---|
+| Language / framework | **Python + Django** | Built-in login system and admin panel; lots of tutorials |
+| Database | **PostgreSQL** (SQLite while developing) | Free, works well with Django |
+| Front end | Django templates + **Bootstrap** | Simple, responsive without much CSS |
+| Map | **Leaflet + OpenStreetMap** | Free, no API key needed |
+| Image storage | Local media folder at first (cloud storage later if needed) | Keep it simple |
+| Containers | **Docker / docker-compose** | Same setup on every computer |
+| Hosting | **Render** (free tier) | Same platform as the example site; deploys from GitHub |
+| Version control & planning | **GitHub** — repo, issues, labels, milestones, wiki | Everything in one place |
+| Editor | VS Code | — |
+
+## Learning resources
+- Django official tutorial — https://docs.djangoproject.com/en/stable/intro/tutorial01/
+- Bootstrap docs — https://getbootstrap.com/docs/
+- Leaflet quick start — https://leafletjs.com/examples/quick-start/
+- Render: deploying a Django app — https://render.com/docs/deploy-django
+- *Pro Git* — https://git-scm.com/book
+
+## Milestones
+
+| # | Milestone | Dates | What "done" means |
+|---|---|---|---|
+| 1 | **Requirements & Planning** | 6 Oct – 12 Oct | Overview, requirements, resources & plan on the wiki; issues created |
+| 2 | **Design & Setup** | 13 Oct – 26 Oct | Mock-ups, data model, Django project running in Docker, "hello world" deployed |
+| 3 | **MVP** | 27 Oct – 16 Nov | Register/login, add/edit/delete artwork, list & detail pages, search |
+| 4 | **Final Release** | 17 Nov – 30 Nov | Map, comments, filters, tests, user manual, final deployment & demo |
+
+Each milestone is also a GitHub **Milestone**, and every issue belongs to one of them — see the [milestones page](https://github.com/bparlaker/cmpe-git-practice/milestones).
+
+## Risks
+| Risk | What I'll do |
+|---|---|
+| I'm new to Django — things take longer than planned | Start with the official tutorial; keep the "Could" requirements for the end |
+| Free hosting limits (app sleeps when idle, small database) | Deploy early (Milestone 2) so surprises show up early |
+| Image uploads / storage problems on the host | Start with small images; move to cloud storage only if needed |
+| Running out of time near the deadline | Must-have features first; MVP finished by mid-November |
