@@ -20,7 +20,7 @@ git rebase main            # replay feature on top of latest main
 # on conflict: fix files, git add, git rebase --continue   (or --abort)
 ```
 
-## Interactive rebase — tidy up before sharing
+## Interactive rebase - tidy up before sharing
 
 ```bash
 git rebase -i HEAD~4
@@ -46,14 +46,14 @@ drop   0cc8a17 wip
 
 Result: 2 clean, meaningful commits instead of 4 noisy ones.
 
-## cherry-pick — copy one commit
+## cherry-pick - copy one commit
 
 ```bash
 git switch main
 git cherry-pick 3b9f0d1      # apply just that commit here
 ```
 
-## bisect — binary-search for the commit that broke something
+## bisect - binary-search for the commit that broke something
 
 ```bash
 git bisect start
