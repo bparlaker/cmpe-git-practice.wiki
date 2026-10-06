@@ -10,7 +10,7 @@
 | Staged a file by accident | `git restore --staged <file>` | No |
 | Last commit, not pushed (message/typo/missing file) | `git commit --amend` | Yes (local only) |
 | Last *n* commits, not pushed | `git reset --soft HEAD~n` / `--mixed` / `--hard` | Yes (local only) |
-| Commit already **pushed** | `git revert <sha>` | **No** – adds a new "inverse" commit |
+| Commit already **pushed** | `git revert <sha>` | **No** - adds a new "inverse" commit |
 | "I lost a commit!" | `git reflog` then `git switch -c rescue <sha>` | No |
 
 ## `reset` modes compared
@@ -20,8 +20,8 @@ Assume `HEAD` is at commit `C` and we run `git reset <mode> HEAD~1` (back to `B`
 | Mode | Branch pointer | Staging area | Working files |
 |---|---|---|---|
 | `--soft` | moves to B | keeps C's changes **staged** | untouched |
-| `--mixed` (default) | moves to B | reset — changes **unstaged** | untouched |
-| `--hard` | moves to B | reset | **reset — changes lost** ⚠️ |
+| `--mixed` (default) | moves to B | reset - changes **unstaged** | untouched |
+| `--hard` | moves to B | reset | **reset - changes lost** ⚠️ |
 
 ## Examples
 
