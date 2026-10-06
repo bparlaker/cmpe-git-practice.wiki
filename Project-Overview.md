@@ -6,8 +6,6 @@
 
 Many of these works only live in small workshops, family homes or a neighbourhood. The goal is to give them a simple online home: a photo, a short story, where it comes from, and a place for people to talk about it.
 
-An example of this kind of site was given in class: https://swe573-2025719006.onrender.com/ (a small gallery of traditional Turkish art forms). My project starts from the same idea and adds **location, tags, search, a map and comments**.
-
 ## 2. Users
 
 1. **Visitor** (not logged in): can browse, search and view artworks.
