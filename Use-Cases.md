@@ -33,141 +33,189 @@ This page shows the use cases as a **drawing** and as **text**, and then the **u
 - **Actor:** Visitor
 - **Trigger:** The visitor clicks "Sign up" or "Log in".
 - **Preconditions:** The visitor is not logged in.
-- **Main flow:**
-    1. The visitor enters a username, an e-mail address and a password.
-    1. The system checks that the username and e-mail are not used.
-    1. The system creates the account and logs the user in.
-- **Alternative flows:**
-    - 2a. The username or e-mail is already used: the system shows an error and asks for another one.
-    - 1b. Log in: the user enters username and password; wrong password shows an error.
-- **Postconditions:** The user is logged in and sees their profile menu.
+
+**Main flow**
+
+1. The visitor enters a username, an e-mail address and a password.
+2. The system checks that the username and e-mail are not used.
+3. The system creates the account and logs the user in.
+
+**Alternative flows**
+
+- 2a. The username or e-mail is already used: the system shows an error and asks for another one.
+- 1b. Log in: the user enters username and password; wrong password shows an error.
+
+**Postconditions:** The user is logged in and sees their profile menu.
 
 ### UC-02 Browse entries by category (FR-6.1, FR-3.9)
 
 - **Actor:** Visitor or registered user
 - **Trigger:** The user opens the "Browse" page.
 - **Preconditions:** None.
-- **Main flow:**
-    1. The system shows level 1 categories (domains).
-    1. The user selects a domain, then a family, then a craft type.
-    1. The system lists the entries of that craft type.
-- **Alternative flows:**
-    - 3a. The craft type has no entries: the system shows an empty message and an "Add an entry" link.
-- **Postconditions:** The user sees a list of entries.
+
+**Main flow**
+
+1. The system shows level 1 categories (domains).
+2. The user selects a domain, then a family, then a craft type.
+3. The system lists the entries of that craft type.
+
+**Alternative flows**
+
+- 3a. The craft type has no entries: the system shows an empty message and an "Add an entry" link.
+
+**Postconditions:** The user sees a list of entries.
 
 ### UC-03 Search and filter entries (FR-6.2, FR-6.3)
 
 - **Actor:** Visitor or registered user
 - **Trigger:** The user types in the search box or opens the filter panel.
 - **Preconditions:** None.
-- **Main flow:**
-    1. The user enters a keyword.
-    1. The user optionally picks filters: craft type, colors, patterns, material, size range with unit.
-    1. The system shows matching entries.
-- **Alternative flows:**
-    - 3a. No match: the system suggests similar keywords or tags.
-- **Postconditions:** The user sees filtered results and can open one (UC-05).
+
+**Main flow**
+
+1. The user enters a keyword.
+2. The user optionally picks filters: craft type, colors, patterns, material, size range with unit.
+3. The system shows matching entries.
+
+**Alternative flows**
+
+- 3a. No match: the system suggests similar keywords or tags.
+
+**Postconditions:** The user sees filtered results and can open one (UC-05).
 
 ### UC-04 Add a craft entry (FR-3.1 to FR-3.7, FR-4.1 to FR-4.3, FR-5.1)
 
 - **Actor:** Registered user
 - **Trigger:** The user clicks "Add an entry".
 - **Preconditions:** The user is logged in. At least one craft type exists.
-- **Main flow:**
-    1. The user chooses a category and a craft type.
-    1. The system shows only that craft type's attributes, with units and allowed values.
-    1. The user fills in measurements (with units), colors, patterns, materials and the other attributes.
-    1. The user places a pin on the map for the production place.
-    1. The user adds tags (UC-08), images and an optional personal story.
-    1. The system checks required fields and saves the entry.
-- **Alternative flows:**
-    - 1a. The craft type does not exist: the user defines it first (UC-07).
-    - 6a. A required field is empty or a value is out of range: the system highlights it and does not save.
-- **Postconditions:** The entry is saved, visible to everyone and shown on the map.
+
+**Main flow**
+
+1. The user chooses a category and a craft type.
+2. The system shows only that craft type's attributes, with units and allowed values.
+3. The user fills in measurements (with units), colors, patterns, materials and the other attributes.
+4. The user places a pin on the map for the production place.
+5. The user adds tags (UC-08), images and an optional personal story.
+6. The system checks required fields and saves the entry.
+
+**Alternative flows**
+
+- 1a. The craft type does not exist: the user defines it first (UC-07).
+- 6a. A required field is empty or a value is out of range: the system highlights it and does not save.
+
+**Postconditions:** The entry is saved, visible to everyone and shown on the map.
 
 ### UC-05 View a craft entry's details (FR-3.7, FR-3.9, FR-5.2)
 
 - **Actor:** Visitor or registered user
 - **Trigger:** The user opens an entry from a list, a search result or a map pin.
 - **Preconditions:** The entry exists and is not hidden.
-- **Main flow:**
-    1. The system shows images with a caption of key attributes (size, colors, material, place).
-    1. The system shows all structured attributes grouped by type, tags, the map pin and the personal story.
-- **Alternative flows:**
-    - 1a. The entry was hidden by the admin: the system shows "not available".
-- **Postconditions:** None (read only). A logged-in user can report the entry (UC-09).
+
+**Main flow**
+
+1. The system shows images with a caption of key attributes (size, colors, material, place).
+2. The system shows all structured attributes grouped by type, tags, the map pin and the personal story.
+
+**Alternative flows**
+
+- 1a. The entry was hidden by the admin: the system shows "not available".
+
+**Postconditions:** None (read only). A logged-in user can report the entry (UC-09).
 
 ### UC-06 Edit or delete own entry (FR-3.8)
 
 - **Actor:** Registered user (owner)
 - **Trigger:** The owner clicks "Edit" or "Delete" on their entry.
 - **Preconditions:** The user is logged in and owns the entry.
-- **Main flow:**
-    1. The system shows the entry form with current values.
-    1. The owner changes values and saves, or confirms deletion.
-- **Alternative flows:**
-    - 1a. The user is not the owner: the buttons are not shown.
-- **Postconditions:** The entry is updated or removed.
+
+**Main flow**
+
+1. The system shows the entry form with current values.
+2. The owner changes values and saves, or confirms deletion.
+
+**Alternative flows**
+
+- 1a. The user is not the owner: the buttons are not shown.
+
+**Postconditions:** The entry is updated or removed.
 
 ### UC-07 Define a new craft type (FR-2.3 to FR-2.5)
 
 - **Actor:** Registered user
 - **Trigger:** The user clicks "Define a new craft type".
 - **Preconditions:** The user is logged in.
-- **Main flow:**
-    1. The user types a name; the system suggests existing similar types.
-    1. The user selects a level 2 category (family).
-    1. The user adds attributes: name, data type, unit (for measurements), allowed values (for choices), required or not.
-    1. The system checks that names are unique and saves the type.
-- **Alternative flows:**
-    - 1a. A suggested type matches: the user picks it instead and goes to UC-04.
-    - 3a. A measurement has no unit: the system asks for one.
-- **Postconditions:** The new craft type can be used for entries by all users.
+
+**Main flow**
+
+1. The user types a name; the system suggests existing similar types.
+2. The user selects a level 2 category (family).
+3. The user adds attributes: name, data type, unit (for measurements), allowed values (for choices), required or not.
+4. The system checks that names are unique and saves the type.
+
+**Alternative flows**
+
+- 1a. A suggested type matches: the user picks it instead and goes to UC-04.
+- 3a. A measurement has no unit: the system asks for one.
+
+**Postconditions:** The new craft type can be used for entries by all users.
 
 ### UC-08 Add or choose tags (FR-4.1 to FR-4.3)
 
 - **Actor:** Registered user
 - **Trigger:** The user types in the tag field (inside UC-04 or UC-06).
 - **Preconditions:** The user is logged in.
-- **Main flow:**
-    1. The system suggests matching predefined and existing tags.
-    1. The user selects a suggested tag.
-- **Alternative flows:**
-    - 2a. The text looks like a misspelling: the system asks "Did you mean ...?".
-    - 2b. No tag fits: the user creates a new tag.
-- **Postconditions:** The tag is attached to the entry.
+
+**Main flow**
+
+1. The system suggests matching predefined and existing tags.
+2. The user selects a suggested tag.
+
+**Alternative flows**
+
+- 2a. The text looks like a misspelling: the system asks "Did you mean ...?".
+- 2b. No tag fits: the user creates a new tag.
+
+**Postconditions:** The tag is attached to the entry.
 
 ### UC-09 Report wrong data (FR-7.1, FR-7.2)
 
 - **Actor:** Registered user
 - **Trigger:** The user clicks "Report" on an entry, a craft type or a tag.
 - **Preconditions:** The user is logged in. The content exists.
-- **Main flow:**
-    1. The user chooses a reason (wrong value, meaningless data, duplicate, inappropriate).
-    1. The system sends the report to the admin queue.
-    1. The system thanks the user.
-- **Alternative flows:**
-    - 2a. The user already reported this content: the system says so.
-- **Postconditions:** A report with status "open" exists. The content does not change.
+
+**Main flow**
+
+1. The user chooses a reason (wrong value, meaningless data, duplicate, inappropriate).
+2. The system sends the report to the admin queue.
+3. The system thanks the user.
+
+**Alternative flows**
+
+- 2a. The user already reported this content: the system says so.
+
+**Postconditions:** A report with status "open" exists. The content does not change.
 
 ### UC-10 Review reports (FR-7.3)
 
 - **Actor:** Admin
 - **Trigger:** The admin opens the report queue.
 - **Preconditions:** The admin is logged in. At least one open report exists.
-- **Main flow:**
-    1. The system lists open reports.
-    1. The admin opens one and sees the content and the reason.
-    1. The admin edits, hides or deletes the content, or dismisses the report.
-- **Alternative flows:**
-    - 3a. Several reports point to the same content: the admin resolves them together.
-- **Postconditions:** The report is "resolved"; the content is changed or left as it was.
 
+**Main flow**
+
+1. The system lists open reports.
+2. The admin opens one and sees the content and the reason.
+3. The admin edits, hides or deletes the content, or dismisses the report.
+
+**Alternative flows**
+
+- 3a. Several reports point to the same content: the admin resolves them together.
+
+**Postconditions:** The report is "resolved"; the content is changed or left as it was.
 
 ## 4. User stories
 
 Each story uses the form *As a ..., I want ..., so that ...*, with acceptance criteria, an estimate and an SLA (how fast the system must answer). US-01 to US-04 are the initial prototype and are also GitHub issues.
-
 
 ### US-01 Sign up (UC-01)
 
