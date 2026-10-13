@@ -32,19 +32,22 @@
 
 ## 5. Milestones
 
-**5.1 Requirements & Planning (6 Oct - 12 Oct)**
+**5.1 Milestone 1: Requirements, Use Cases & Mockups (6 Oct - 13 Oct)**
 
-- Overview, requirements, resources and plan are on the wiki.
-- Planning issues are created.
+- Overview, requirements and requirement validation on the wiki
+- Domain model with the Kilim example
+- Use cases as text and diagrams, user stories
+- Mockups of 3 screens
 
-**5.2 Design & Setup (13 Oct - 26 Oct)**
+**5.2 Milestone 2: Initial Prototype (14 Oct - 20 Oct)**
 
-- Mock-ups of the main pages
-- Data model
 - Django project running in Docker
-- A "hello world" version deployed on Render
+- Sign up and log in (US-01)
+- Add a Kilim entry with units, colors, patterns (US-02) and a map pin (US-03)
+- Entry detail page (US-04)
+- Deployed on Render
 
-The development milestones will be planned after the design phase. Every issue belongs to one milestone; see the [milestones page](https://github.com/bparlaker/cmpe-git-practice/milestones).
+The next milestones will be planned after the prototype. Every issue belongs to one milestone; see the [milestones page](https://github.com/bparlaker/cmpe-git-practice/milestones).
 
 ## 6. Risks and what I will do
 
