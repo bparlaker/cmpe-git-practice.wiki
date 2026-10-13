@@ -101,12 +101,6 @@ Validation asks: *are we writing the right thing?* I checked two things:
 4. **FR-3.8 has no user story.** It is small and not part of the prototype, so the story will be written later.
 5. **FR-8.1 (comments) has no use case.** It stays a *Could*; it may be out of scope this term.
 
-### 3.3 Open questions for the instructor
-
-1. Should a user-defined craft type need admin approval, or is reporting enough?
-2. Are 3 category levels enough?
-3. Does SLA mean response time, or a priority level?
-
 ## Related pages
 
 - [[Domain Model]]: categories, craft types, attributes and the Kilim example
