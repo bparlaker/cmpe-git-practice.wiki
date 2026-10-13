@@ -1,6 +1,9 @@
 **🎨 Term Project**
 - [[Project Overview]]
 - [[Requirements]]
+- [[Domain Model]]
+- [[Use Cases]]
+- [[Mockups]]
 - [[Resources and Plan]]
 
 **📘 Git**
