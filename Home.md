@@ -6,24 +6,23 @@ This wiki collects my notes on **Git version management** and on how this reposi
 I'm **Berker Parlaker** - see the [README](https://github.com/bparlaker/cmpe-git-practice#readme) for a short introduction. What I like most about Git: every change is recorded, attributed, explained and reversible.
 
 ## 🎨 Term project: Local Art Archive
-A website for sharing and discovering **local and traditional art** (ebru, çini, kilim, miniature, local artists…).
+A website for sharing and discovering **local and traditional art** (kilim, ebru, çini, miniature, local artists...). Every craft entry is saved as structured data through the fields of its craft type.
 
-| Page | Contents |
-|---|---|
-| [[Project Overview]] | The idea, users, a sample scenario, scope |
-| [[Requirements]] | Functional & non-functional requirements (MoSCoW) and first data model |
-| [[Resources and Plan]] | People, time, tools, milestones, risks |
+1. [[Project Overview]]: the idea, users, a sample scenario, scope
+2. [[Requirements]]: functional and non-functional requirements (MoSCoW) and requirement validation
+3. [[Domain Model]]: category tree, craft types, attributes with units, the Kilim example
+4. [[Use Cases]]: use case diagram, UC-04 flow, 10 use cases and user stories
+5. [[Mockups]]: 3 screens (add an entry, entry detail, define a craft type)
+6. [[Resources and Plan]]: people, time, tools, milestones, risks
 
 ## Git notes
 
-| Page | What you'll learn |
-|---|---|
-| [[Git Internals]] | What a commit *really* is - blobs, trees, SHA-1 hashes and the commit graph |
-| [[Branching and Merging]] | Branches as cheap pointers, fast-forward vs. merge commits, resolving conflicts |
-| [[Undoing Changes]] | `restore`, `reset`, `revert`, `reflog` - which one, when |
-| [[Rebase and Clean History]] | `rebase`, interactive rebase, `cherry-pick`, `bisect` |
-| [[Issue Labels]] | The label taxonomy used here and the research behind it |
-| [[Writing Good Issues]] | Template and checklist for well-formed issues |
+1. [[Git Internals]]: what a commit *really* is (blobs, trees, SHA-1 hashes and the commit graph)
+2. [[Branching and Merging]]: branches as cheap pointers, fast-forward vs. merge commits, resolving conflicts
+3. [[Undoing Changes]]: `restore`, `reset`, `revert`, `reflog` and when to use which
+4. [[Rebase and Clean History]]: `rebase`, interactive rebase, `cherry-pick`, `bisect`
+5. [[Issue Labels]]: the label groups used here and the research behind them
+6. [[Writing Good Issues]]: template and checklist for well-formed issues
 
 ## Quick start
 
