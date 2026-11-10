@@ -32,22 +32,37 @@
 
 ## 5. Milestones
 
-**5.1 Milestone 1: Requirements, Use Cases & Mockups (6 Oct - 13 Oct)**
+**5.1 Milestone 1: Requirements, Use Cases & Mockups (6 Oct - 13 Oct)** - done
 
 - Overview, requirements and requirement validation on the wiki
 - Domain model with the Kilim example
 - Use cases as text and diagrams, user stories
 - Mockups of 3 screens
 
-**5.2 Milestone 2: Initial Prototype (14 Oct - 20 Oct)**
+**5.2 Milestone 2: Initial Prototype (14 Oct - 20 Oct)** - done, only the Render deploy is left
 
 - Django project running in Docker
 - Sign up and log in (US-01)
 - Add a Kilim entry with units, colors, patterns (US-02) and a map pin (US-03)
 - Entry detail page (US-04)
-- Deployed on Render
+- Deploy files for Render (render.yaml, build.sh)
 
-The next milestones will be planned after the prototype. Every issue belongs to one milestone; see the [milestones page](https://github.com/bparlaker/cmpe-git-practice/milestones).
+**5.3 Milestone 3: MVP (until 16 Nov)** - done
+
+- Define a craft type, similar names are suggested (US-05)
+- Tag suggestions and "Did you mean ...?" (US-06)
+- Browse by category (US-07), search and filter by attributes (US-08)
+- Report wrong data (US-09) and the admin review (US-10)
+- Edit or delete own entry, map of all entries, profile page, JSON export
+
+**5.4 Milestone 4: Final Release (until 30 Nov)**
+
+- The site live on Render and checked on phones
+- Comments on entries
+- User manual on the wiki
+- More tests and the final demo
+
+Every issue belongs to one milestone; see the [milestones page](https://github.com/bparlaker/cmpe-git-practice/milestones).
 
 ## 6. Risks and what I will do
 
