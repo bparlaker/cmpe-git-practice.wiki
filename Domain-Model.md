@@ -81,6 +81,16 @@ Because the data is structured, the system can answer questions like *"show kili
 - Kilim weaving techniques: https://www.kilim.com
 - Kilim motifs and meanings: https://www.halicizade.com
 
+## 5. Changes at the MVP (what the code does now)
+
+This page is the plan from Milestone 1. While building the MVP I changed a few things. The model as it is in the code now, with a class diagram, is in [docs/design.md](https://github.com/bparlaker/cmpe-git-practice/blob/main/docs/design.md).
+
+1. **Pattern is not its own entity.** The patterns of a craft type are the allowed values of its "Patterns" attribute (multiple choice). This is simpler and works the same way as the other choices. The short meaning of a pattern is not stored yet.
+2. **CraftType has no approval status.** A new craft type can be used right away. Wrong or duplicate types are handled by the similar name warning and by reports to the admin.
+3. **Data types:** "Location" is removed, because every entry already has a map pin. "Short text" (max 100 characters) is new, for names like the maker. Area (m²) is not used by any craft type yet, so it is not in the unit list.
+4. **Images are optional.** An entry without a photo shows "no photo yet".
+5. **New entities:** **Comment** (entry, author, text, created at) and **CraftEntry.is_hidden** for the admin's decision after a report.
+
 ## Related pages
 
 - [[Requirements]] (FR-2.x and FR-3.x)
