@@ -213,6 +213,27 @@ This page shows the use cases as a **drawing** and as **text**, and then the **u
 
 **Postconditions:** The report is "resolved"; the content is changed or left as it was.
 
+### UC-11 Comment on an entry (FR-8.1)
+
+Added at the MVP. It was a *Could* without a use case in Milestone 1.
+
+- **Actor:** Registered user
+- **Trigger:** The user wants to say something about an entry, for example "my grandmother had the same pattern".
+- **Preconditions:** The user is logged in. The entry is not hidden.
+
+**Main flow**
+
+1. The user opens the entry page and goes to Comments.
+2. The user writes a comment (max 500 characters) and clicks "Add comment".
+3. The system saves it and shows it with the author and the date.
+
+**Alternative flows**
+
+- 2a. The comment is empty or only spaces: the system shows an error and saves nothing.
+- 3a. The author or the admin deletes the comment later.
+
+**Postconditions:** The comment is under the entry. The entry data itself does not change.
+
 ## 4. User stories
 
 Each story uses the form *As a ..., I want ..., so that ...*, with acceptance criteria, an estimate and an SLA (how fast the system must answer). US-01 to US-04 are the initial prototype and are also GitHub issues.
@@ -296,6 +317,13 @@ As the admin, I want a list of open reports, so that I can fix or hide bad conte
 - **Acceptance criteria:** I see open reports with content and reason. I can edit, hide or delete the content, or dismiss the report; the report becomes "resolved".
 - **Estimate:** 4 hours
 - **SLA:** queue loads under 2 seconds
+
+### US-11 Comments (UC-11)
+
+As a registered user, I want to write a short comment under an entry, so that I can share what I know about the object.
+
+- **Acceptance criteria:** Logged-in users can write a comment. Comments show the author and the date. The author or the admin can delete a comment.
+- **Tests:** `CommentTests` in `archive/tests.py`
 
 **Total estimate:** about 61 hours. Initial prototype (US-01 to US-04): 27 hours.
 
