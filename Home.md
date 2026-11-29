@@ -14,6 +14,9 @@ A website for sharing and discovering **local and traditional art** (kilim, ebru
 4. [[Use Cases]]: use case diagram, UC-04 flow, 10 use cases and user stories
 5. [[Mockups]]: 3 screens (add an entry, entry detail, define a craft type)
 6. [[Resources and Plan]]: people, time, tools, milestones, risks
+7. [[System Manual]]: install, Docker, Render, API, tests
+
+**Live site:** https://local-art-archive.onrender.com · **API docs:** https://local-art-archive.onrender.com/api/docs/ · **MVP report:** [reports/m2_parlaker.md](https://github.com/bparlaker/cmpe-git-practice/blob/main/reports/m2_parlaker.md)
 
 ## Git notes
 
