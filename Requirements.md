@@ -19,7 +19,7 @@
 - **FR-2.1** The system has a category tree with 3 levels: Domain > Family > Craft Type. The admin manages levels 1 and 2. *(Must)*
 - **FR-2.2** The system comes with predefined craft types (at least Kilim, Ebru, Çini and Miniature). Each has a set of attribute definitions. *(Must)*
 - **FR-2.3** A registered user can define a new craft type: its name, its level 2 category and its attribute definitions. *(Should)*
-- **FR-2.4** Each attribute definition has a name, a data type (measurement, single choice, multiple choice, year or period, location, yes or no), a unit for measurements, a list of allowed values for choices, and a required flag. *(Must)*
+- **FR-2.4** Each attribute definition has a name, a data type (measurement, single choice, multiple choice, year or period, yes or no, short text for names), a unit for measurements, a list of allowed values for choices, and a required flag. *(Must)* *(changed at the MVP, see the changelog)*
 - **FR-2.5** While a user types a new craft type or attribute name, the system suggests existing names that differ by at most 2 letters (ignoring case and Turkish characters), to avoid duplicates. *(Should)*
 
 ### 1.3 Craft entries
@@ -29,8 +29,8 @@
 - **FR-3.3** Measurements are entered with a unit from an allowed list (for example cm or m, g or kg). The system stores a base unit and converts for display. *(Must)*
 - **FR-3.4** An entry can have multiple colors (from a fixed palette) and multiple patterns (from the craft type's pattern list). *(Must)*
 - **FR-3.5** Background information is structured: making technique, materials, culture or community, place of origin, production period and use are all chosen from lists or entered as measurements, years or locations. *(Must)*
-- **FR-3.6** The only free text field is the personal story of the entry. *(Must)*
-- **FR-3.7** An entry has one or more images. Under each image, the key attributes (size, colors, material, production place) are shown as a caption. *(Should)*
+- **FR-3.6** The only long free text field is the personal story of the entry. Short names (for example the maker) use the short text type, max 100 characters. *(Must)* *(changed at the MVP)*
+- **FR-3.7** An entry can have images (optional). Under each image, the key attributes (size, colors, material, production place) are shown as a caption. Without an image the caption is shown under a "no photo yet" box. *(Should)* *(changed at the MVP)*
 - **FR-3.8** A user can edit or delete only their own entries. *(Must)*
 - **FR-3.9** Everyone can view an entry's detail page. *(Must)*
 
@@ -59,7 +59,7 @@
 
 ### 1.8 Community
 
-- **FR-8.1** Logged-in users can comment on an entry. *(Could)*
+- **FR-8.1** Logged-in users can comment on an entry. The author or the admin can delete a comment. *(Could, done at the MVP)*
 
 ## 2. Non-functional requirements
 
@@ -100,6 +100,16 @@ Validation asks: *are we writing the right thing?* I checked two things:
 3. **FR-2.3 and FR-3.2 looked like a contradiction** (users can define fields, but cannot add fields). Fixed: new fields are added only in a craft type definition, never in an entry.
 4. **FR-3.8 has no user story.** It is small and not part of the prototype, so the story will be written later.
 5. **FR-8.1 (comments) has no use case.** It stays a *Could*; it may be out of scope this term.
+
+## 4. Changelog
+
+**Milestone 2 (MVP, 30 Nov)**
+
+1. **FR-2.4:** the data type "location" is removed, because the production place is already the map pin of every entry (FR-5.1). The new type "short text" (max 100 characters) is for names like the maker or the artist.
+2. **FR-3.6:** the short text type is a small exception for names. The personal story is still the only long free text.
+3. **FR-3.7:** images are optional. Many people have no good photo of an old object, and a required photo stopped them from adding it.
+4. **FR-8.1:** comments are done, although they were a *Could*.
+5. **New:** a REST API with Swagger documentation (supports NFR-8). The status of every requirement is in the [MVP report](https://github.com/bparlaker/cmpe-git-practice/blob/main/reports/m2_parlaker.md#4-requirement-status).
 
 ## Related pages
 
