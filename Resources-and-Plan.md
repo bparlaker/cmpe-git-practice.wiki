@@ -39,7 +39,7 @@
 - Use cases as text and diagrams, user stories
 - Mockups of 3 screens
 
-**5.2 Milestone 2: Initial Prototype (14 Oct - 20 Oct)** - done, only the Render deploy is left
+**5.2 Milestone 2: Initial Prototype (14 Oct - 20 Oct)** - done (the Render deploy followed on 29 Nov)
 
 - Django project running in Docker
 - Sign up and log in (US-01)
@@ -47,20 +47,25 @@
 - Entry detail page (US-04)
 - Deploy files for Render (render.yaml, build.sh)
 
-**5.3 Milestone 3: MVP (until 16 Nov)** - done
+**5.3 Milestone 3: MVP (due 30 Nov, demo 1 Dec)** - done, deployed on Render
 
 - Define a craft type, similar names are suggested (US-05)
 - Tag suggestions and "Did you mean ...?" (US-06)
 - Browse by category (US-07), search and filter by attributes (US-08)
 - Report wrong data (US-09) and the admin review (US-10)
 - Edit or delete own entry, map of all entries, profile page, JSON export
+- REST API with Swagger documentation, comments, phone layout, GitHub Actions
+- MVP report: [reports/m2_parlaker.md](https://github.com/bparlaker/cmpe-git-practice/blob/main/reports/m2_parlaker.md)
 
-**5.4 Milestone 4: Final Release (until 30 Nov)**
+**5.4 Milestone 4: Final Release (code freeze 6 Dec, demo 8 Dec, report 11 Dec)**
 
-- The site live on Render and checked on phones
-- Comments on entries
+The dates moved: the instructor updated the course schedule on Moodle on 23 Nov.
+
+- User tests with real people and the changes they show
 - User manual on the wiki
-- More tests and the final demo
+- Similar name suggestions also for attribute names (FR-2.5), page speed (NFR-6)
+- Three API usage scenarios with cURL
+- Pre-release v0.9 on 6 Dec, final demo on 8 Dec, final report on 11 Dec
 
 Every issue belongs to one milestone; see the [milestones page](https://github.com/bparlaker/cmpe-git-practice/milestones).
 
