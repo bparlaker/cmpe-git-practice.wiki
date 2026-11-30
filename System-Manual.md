@@ -38,7 +38,7 @@ Then open http://localhost:8000
 
 - `docker-compose.yml` starts two containers: `db` (PostgreSQL 16) and `web` (my Django app).
 - The web container waits until the database is ready (healthcheck), then runs `migrate`, `load_initial_data` and the server.
-- Uploaded photos are saved in the `media` folder on your computer, so they stay when the container is removed.
+- Uploaded photos are saved in the PostgreSQL database (see `archive/storage.py`), so they stay when the container is removed.
 
 To make an admin account inside the container:
 
@@ -88,6 +88,7 @@ python manage.py test
 - `archive/forms.py`: the forms, also the dynamic entry form built from the craft type fields
 - `archive/views.py`: the pages
 - `archive/api.py` and `archive/serializers.py`: the REST API
+- `archive/storage.py`: saves uploaded photos in the database
 - `archive/units.py`: unit conversion to the base units (cm, g)
 - `archive/similar.py`: the "similar name" check (edit distance)
 - `archive/management/commands/load_initial_data.py`: the start data
@@ -95,6 +96,6 @@ python manage.py test
 
 ## 9. Known limits
 
-- On the free Render plan, uploaded photos are saved on the server's disk. This disk is reset on every new deploy, so photos can disappear. A real version would save photos in a storage service like Amazon S3 or Cloudinary.
+- Uploaded photos are saved in the database, because the free Render plan resets the server's disk when the service sleeps or deploys again. This is fine for a class project with a few photos. A big site would use a storage service like Amazon S3.
 - The free Render service sleeps after some time without visitors. The first page after that can take about a minute.
 - The place search uses the free Nominatim service of OpenStreetMap, so it should not be used for many searches per second.
