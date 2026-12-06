@@ -18,9 +18,10 @@
 
 - **FR-2.1** The system has a category tree with 3 levels: Domain > Family > Craft Type. The admin manages levels 1 and 2. *(Must)*
 - **FR-2.2** The system comes with predefined craft types (at least Kilim, Ebru, Çini and Miniature). Each has a set of attribute definitions. *(Must)*
-- **FR-2.3** A registered user can define a new craft type: its name, its level 2 category and its attribute definitions. *(Should)*
-- **FR-2.4** Each attribute definition has a name, a data type (measurement, single choice, multiple choice, year or period, yes or no, short text for names), a unit for measurements, a list of allowed values for choices, and a required flag. *(Must)* *(changed at the MVP, see the changelog)*
+- **FR-2.3** A registered user can define a new craft type: its name, an optional level 2 category and its attribute definitions. A type without a category is listed under "Other crafts". The page explains what counts as a craft. *(Should)* *(changed for the final release)*
+- **FR-2.4** Each attribute definition has a name, a data type (measurement, single choice, multiple choice, year or period, yes or no), a unit for measurements, a list of allowed values for choices, and a required flag. There is no free text data type. *(Must)* *(changed for the final release)*
 - **FR-2.5** While a user types a new craft type or attribute name, the system suggests existing names that differ by at most 2 letters (ignoring case and Turkish characters), to avoid duplicates. *(Should)*
+- **FR-2.6** A craft type says if the craft is still made today (yes, only by a few masters, no, unknown). *(Could)* *(new in the final release)*
 
 ### 1.3 Craft entries
 
@@ -29,10 +30,13 @@
 - **FR-3.3** Measurements are entered with a unit from an allowed list (for example cm or m, g or kg). The system stores a base unit and converts for display. *(Must)*
 - **FR-3.4** An entry can have multiple colors (from a fixed palette) and multiple patterns (from the craft type's pattern list). *(Must)*
 - **FR-3.5** Background information is structured: making technique, materials, culture or community, place of origin, production period and use are all chosen from lists or entered as measurements, years or locations. *(Must)*
-- **FR-3.6** The only long free text field is the personal story of the entry. Short names (for example the maker) use the short text type, max 100 characters. *(Must)* *(changed at the MVP)*
-- **FR-3.7** An entry can have images (optional). Under each image, the key attributes (size, colors, material, production place) are shown as a caption. Without an image the caption is shown under a "no photo yet" box. *(Should)* *(changed at the MVP)*
+- **FR-3.6** The only free text of an entry is its personal story. Who made the object is a choice ("Made by"), not a name typed as text. *(Must)* *(changed for the final release)*
+- **FR-3.7** An entry can have images (optional). Under the first image, the key attributes (size, colors, material, production place) are shown as a caption. Without an image the caption is shown under a "no photo yet" box. Each image has a text that says what it shows, the date it was taken and, when it is not the user's own photo, its author, licence and source. Images can be opened and zoomed. *(Should)* *(changed for the final release)*
 - **FR-3.8** A user can edit or delete only their own entries. *(Must)*
 - **FR-3.9** Everyone can view an entry's detail page. *(Must)*
+- **FR-3.10** An entry can be described as one object or by its parts. Each part has a name, a piece count, its own dimensions (width, length, depth, diameter, stored in cm), materials, techniques, colors and patterns. Materials and techniques come from lists that users can extend. *(Should)* *(new in the final release)*
+- **FR-3.11** An entry can have a link to a video of the object or of how it is made. *(Could)* *(new in the final release)*
+- **FR-3.12** Numbers can be typed with a decimal point or a decimal comma. *(Should)* *(new in the final release)*
 
 ### 1.4 Tags
 
@@ -44,22 +48,31 @@
 
 - **FR-5.1** A user sets the production place of an entry by placing a pin on a map or by searching a place name. *(Must)*
 - **FR-5.2** Everyone can see entries on a map and open one by clicking its pin. *(Should)*
+- **FR-5.3** When the user puts the pin by clicking on the map, the place name is filled in from the map. The coordinates are always stored, so the entry stays in the right place if a place name changes. *(Could)* *(new in the final release)*
 
 ### 1.6 Browsing and search
 
 - **FR-6.1** Users can browse entries through the category tree. *(Must)*
 - **FR-6.2** Users can filter entries by attribute values, for example color, pattern, material or a size range. *(Should)*
-- **FR-6.3** Users can search entries by keyword in titles, craft type names and tags. *(Must)*
+- **FR-6.3** Users can search entries by keyword in titles, craft type names, tags, place names and stories. *(Must)* *(changed for the final release)*
+- **FR-6.4** Users can search by location: by a place name, and by an area of the map (only the entries whose pin is inside the visible area). *(Should)* *(new in the final release)*
+- **FR-6.5** On an entry page, each choice value, color and the place is a link to the other entries with the same value (related search). The page also shows other entries of the same craft type. *(Could)* *(new in the final release)*
 
 ### 1.7 Reporting and moderation
 
-- **FR-7.1** A logged-in user can report an entry, a craft type or a tag as wrong or meaningless, choosing a reason from a list. *(Must)*
+- **FR-7.1** A logged-in user can report an entry, a craft type or a tag as wrong or meaningless, choosing a reason from a list and explaining it in a text box. *(Must)* *(changed for the final release)*
 - **FR-7.2** Reports go only to the admin. They are not shown publicly and do not change the content automatically. *(Must)*
 - **FR-7.3** The admin can review a report and then edit, hide or delete the reported content, or dismiss the report. *(Must)*
 
 ### 1.8 Community
 
-- **FR-8.1** Logged-in users can comment on an entry. The author or the admin can delete a comment. *(Could, done at the MVP)*
+- **FR-8.1** Logged-in users can comment on an entry of someone else. A user cannot comment on their own entry. The author or the admin can delete a comment. *(Could, done at the MVP)* *(changed for the final release)*
+- **FR-8.2** Logged-in users can add their own story to an entry of someone else. All stories are listed on one page. The author or the admin can delete a story. *(Should)* *(new in the final release)*
+- **FR-8.3** A logged-in user can save entries and find them on their own profile. Only the user sees this list. *(Could)* *(new in the final release)*
+
+### 1.9 API
+
+- **FR-9.1** A REST API gives the entries, craft types, categories and tags as JSON, with the same filters as the search page (FR-6.2 to FR-6.4). Logged-in users can add comments and stories and save entries through the API. The API is documented with Swagger UI. *(Should)* *(new in the final release)*
 
 ## 2. Non-functional requirements
 
@@ -110,6 +123,22 @@ Validation asks: *are we writing the right thing?* I checked two things:
 3. **FR-3.7:** images are optional. Many people have no good photo of an old object, and a required photo stopped them from adding it.
 4. **FR-8.1:** comments are done, although they were a *Could*.
 5. **New:** a REST API with Swagger documentation (supports NFR-8). The status of every requirement is in the [MVP report](https://github.com/bparlaker/cmpe-git-practice/blob/main/reports/m2_parlaker.md#4-requirement-status).
+
+### Final release (after the MVP demo on 01.12)
+
+The changes come from the feedback in the MVP demo and from ideas I noted in the other demos. The reasons are in the [milestone review](https://github.com/bparlaker/cmpe-git-practice/blob/main/reports/m2_parlaker.md#8-milestone-review) and in [docs/design.md](https://github.com/bparlaker/cmpe-git-practice/blob/main/docs/design.md), section 6.
+
+1. **FR-2.4, FR-3.6:** the "short text" data type is removed. The demo asked why the maker is free text, and it was right: it brought free text back. "Made by" is now a choice, old values were mapped by a migration.
+2. **FR-2.3:** a craft type does not need a family any more, because not every craft fits one.
+3. **FR-3.10 (new):** parts. A set, a costume or a tent cannot be described with one set of dimensions.
+4. **FR-3.7, FR-3.11 (new):** a text, a date and a credit for each photo, zoom, and a video link.
+5. **FR-3.12 (new):** the decimal comma, found in the user tests.
+6. **FR-6.3 to FR-6.5:** search by place and by map area, and related search from the values of an entry.
+7. **FR-7.1:** a report has a text box. Both user testers and the demo asked for it.
+8. **FR-8.1 to FR-8.3:** no comments on your own entry, stories of other users, saved entries.
+9. **FR-2.6 (new):** "is this craft still made today?".
+10. **FR-9.1 (new):** the API is now a requirement of its own, with the filters and the write endpoints of the final release.
+11. **Not done:** follow, timeline and notifications, comparing two entries side by side, a region instead of one exact pin, and free text fields for cultural information (they would break FR-3.6).
 
 ## Related pages
 
