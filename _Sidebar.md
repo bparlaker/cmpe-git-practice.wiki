@@ -5,6 +5,9 @@
 - [[Use Cases]]
 - [[Mockups]]
 - [[Resources and Plan]]
+- [[System Manual]]
+- [[User Manual]]
+- [[Final Deliverables]]
 
 **📘 Git**
 - [[Home]]
