@@ -10,11 +10,11 @@ Every deliverable of the final milestone, with a link to where it is. The same l
 - **API documentation (Swagger UI):** https://local-art-archive.onrender.com/api/docs/
 - **Dockerized:** yes, [Dockerfile](https://github.com/bparlaker/cmpe-git-practice/blob/main/Dockerfile) and [docker-compose.yml](https://github.com/bparlaker/cmpe-git-practice/blob/main/docker-compose.yml)
 - **Install and run instructions:** [README, "Run the project"](https://github.com/bparlaker/cmpe-git-practice#run-the-project) and [[System Manual]]
-- **Test accounts:** given on Moodle with the submission and in the final report
+- **Test accounts:** the usernames are in the final report (section 2), the passwords are given on Moodle with the submission
 
 ## Reports
 
-- **Final report (PDF):** `deliverables/final_report_parlaker.pdf` in the [deliverables folder](https://github.com/bparlaker/cmpe-git-practice/tree/main/deliverables), added by the report deadline (11.12.2026)
+- **Final report (PDF):** [deliverables/final_report_parlaker.pdf](https://github.com/bparlaker/cmpe-git-practice/blob/main/deliverables/final_report_parlaker.pdf)
 - **MVP report and milestone review:** [reports/m2_parlaker.md](https://github.com/bparlaker/cmpe-git-practice/blob/main/reports/m2_parlaker.md)
 
 ## Documents
@@ -37,5 +37,5 @@ Every deliverable of the final milestone, with a link to where it is. The same l
 
 ## Demo video
 
-- **Final demo video (5 minutes at most):** linked from the final report and added to the release page by the report deadline
+- **Final demo video (4 minutes 39 seconds):** [final_demo_video_parlaker.mp4](https://github.com/bparlaker/cmpe-git-practice/releases/download/v0.9/final_demo_video_parlaker.mp4), on the [v0.9 release page](https://github.com/bparlaker/cmpe-git-practice/releases/tag/v0.9)
 - **MVP demo video:** on the [milestone-2 release](https://github.com/bparlaker/cmpe-git-practice/releases/tag/milestone-2)
