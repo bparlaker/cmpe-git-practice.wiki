@@ -18,23 +18,23 @@
 
 - **FR-2.1** The system has a category tree with 3 levels: Domain > Family > Craft Type. The admin manages levels 1 and 2. *(Must)*
 - **FR-2.2** The system comes with predefined craft types (at least Kilim, Ebru, Çini and Miniature). Each has a set of attribute definitions. *(Must)*
-- **FR-2.3** A registered user can define a new craft type: its name, an optional level 2 category and its attribute definitions. A type without a category is listed under "Other crafts". The page explains what counts as a craft. *(Should)* *(changed for the final release)*
+- **FR-2.3** A registered user can define a new craft type: its name, a description, an optional family (level 2 category) and its attribute definitions, as many as it needs. If no family fits, the user can type a new family, and a new domain for it. A type without a family is listed under "Other crafts". The page explains what counts as a craft. *(Should)* *(changed for the final release)*
 - **FR-2.4** Each attribute definition has a name, a data type (measurement, single choice, multiple choice, year or period, yes or no), a unit for measurements, a list of allowed values for choices, and a required flag. There is no free text data type. *(Must)* *(changed for the final release)*
-- **FR-2.5** While a user types a new craft type or attribute name, the system suggests existing names that differ by at most 2 letters (ignoring case and Turkish characters), to avoid duplicates. *(Should)*
+- **FR-2.5** While a user types a new craft type name, a new family name or an attribute name, the system suggests existing names that differ by at most 2 letters (ignoring case and Turkish characters), to avoid duplicates. *(Should)*
 - **FR-2.6** A craft type says if the craft is still made today (yes, only by a few masters, no, unknown). *(Could)* *(new in the final release)*
 
 ### 1.3 Craft entries
 
 - **FR-3.1** A logged-in user can add a craft entry by choosing a craft type and filling in that type's attributes. Required attributes must be filled. *(Must)*
 - **FR-3.2** A user cannot add extra fields to an entry. Only the attributes defined by the craft type are shown; new fields can only be added by defining or editing a craft type (FR-2.3). *(Must)*
-- **FR-3.3** Measurements are entered with a unit from an allowed list (for example cm or m, g or kg). The system stores a base unit and converts for display. *(Must)*
+- **FR-3.3** Measurements are entered with a unit from an allowed list: mm, cm, m, inch, foot for lengths, g, kg, ounce, pound for weights, ml, litre for volumes, and a plain count. The system stores a base unit and converts for display. *(Must)* *(more units in the final release)*
 - **FR-3.4** An entry can have multiple colors (from a fixed palette) and multiple patterns (from the craft type's pattern list). *(Must)*
-- **FR-3.5** Background information is structured: making technique, materials, culture or community, place of origin, production period and use are all chosen from lists or entered as measurements, years or locations. *(Must)*
+- **FR-3.5** Background information is structured: making technique, materials, culture or community, production period and use are chosen from lists or entered as measurements or periods. A period is a year, a range of years, an exact date, a century or "unknown". *(Must)* *(changed for the final release)*
 - **FR-3.6** The only free text of an entry is its personal story. Who made the object is a choice ("Made by"), not a name typed as text. *(Must)* *(changed for the final release)*
 - **FR-3.7** An entry can have images (optional). Under the first image, the key attributes (size, colors, material, production place) are shown as a caption. Without an image the caption is shown under a "no photo yet" box. Each image has a text that says what it shows, the date it was taken and, when it is not the user's own photo, its author, licence and source. Images can be opened and zoomed. *(Should)* *(changed for the final release)*
 - **FR-3.8** A user can edit or delete only their own entries. *(Must)*
 - **FR-3.9** Everyone can view an entry's detail page. *(Must)*
-- **FR-3.10** An entry can be described as one object or by its parts. Each part has a name, a piece count, its own dimensions (width, length, depth, diameter, stored in cm), materials, techniques, colors and patterns. Materials and techniques come from lists that users can extend. *(Should)* *(new in the final release)*
+- **FR-3.10** An entry can be described as one object or by its parts. Each part has a name, a piece count, its own dimensions (width, length, depth, diameter, stored in cm), materials, techniques, tools, colors and patterns. Materials, techniques and tools come from lists that users can extend. *(Should)* *(new in the final release)*
 - **FR-3.11** An entry can have a link to a video of the object or of how it is made. *(Could)* *(new in the final release)*
 - **FR-3.12** Numbers can be typed with a decimal point or a decimal comma. *(Should)* *(new in the final release)*
 
@@ -53,10 +53,11 @@
 ### 1.6 Browsing and search
 
 - **FR-6.1** Users can browse entries through the category tree. *(Must)*
-- **FR-6.2** Users can filter entries by attribute values, for example color, pattern, material or a size range. *(Should)*
-- **FR-6.3** Users can search entries by keyword in titles, craft type names, tags, place names and stories. *(Must)* *(changed for the final release)*
+- **FR-6.2** Users can filter entries by attribute values, for example a color, a pattern, a size range in any unit or a range of years, and by the material, technique or tool of a part. *(Should)* *(changed for the final release)*
+- **FR-6.3** Users can search entries by keyword. The keyword looks in titles, craft type names, places, stories, every field value, tags, colors and parts. Every word must be found. *(Must)* *(changed for the final release)*
 - **FR-6.4** Users can search by location: by a place name, and by an area of the map (only the entries whose pin is inside the visible area). *(Should)* *(new in the final release)*
 - **FR-6.5** On an entry page, each choice value, color and the place is a link to the other entries with the same value (related search). The page also shows other entries of the same craft type. *(Could)* *(new in the final release)*
+- **FR-6.6** Users can compare two entries of the same craft type side by side, field by field. *(Could)* *(new in the final release)*
 
 ### 1.7 Reporting and moderation
 
@@ -138,7 +139,15 @@ The changes come from the feedback in the MVP demo and from ideas I noted in the
 8. **FR-8.1 to FR-8.3:** no comments on your own entry, stories of other users, saved entries.
 9. **FR-2.6 (new):** "is this craft still made today?".
 10. **FR-9.1 (new):** the API is now a requirement of its own, with the filters and the write endpoints of the final release.
-11. **Not done:** follow, timeline and notifications, comparing two entries side by side, a region instead of one exact pin, and free text fields for cultural information (they would break FR-3.6).
+11. **FR-2.3:** a new craft type can get a new family and a new domain, and as many fields as it needs (code freeze, PR #63).
+12. **FR-3.3:** more units: inch, foot, ounce, pound, ml, litre and a plain count (PR #63).
+13. **FR-3.5:** the production period is structured and can be filtered by years (PR #63).
+14. **FR-3.10:** parts also have tools (PR #63).
+15. **FR-6.2, FR-6.3:** the keyword looks in every field value, the parts, tags and colors, and there are filters for the material, technique and tool of a part (PR #63).
+16. **FR-6.6 (new):** compare two entries side by side (PR #63).
+17. **Not done:** follow, timeline and notifications, a region instead of one exact pin, a Turkish interface, and free text fields for cultural information (they would break FR-3.6).
+
+The status of every requirement at the end of the project is in the [final report](https://github.com/bparlaker/cmpe-git-practice/blob/main/deliverables/final_report_parlaker.pdf), section 7. Two are not completed: FR-2.5 for attribute names (the check works for craft type and family names), and NFR-5 (the Docker files were never run).
 
 ## Related pages
 
